@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Best and Look Family Salon | Premium Beauty Parlour</title>
+    <meta name="description" content="Best and Look Family Salon - Budget-friendly premium hair, grooming, and beauty services. Open until 10 PM. Book your appointment today!">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- AOS Animation CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Sticky Floating Actions for Mobile -->
+    <div class="floating-actions">
+        <a href="https://wa.me/placeholder" class="float-btn whatsapp" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        <a href="tel:[Placeholder Phone Number]" class="float-btn call" aria-label="Call Now"><i class="fas fa-phone-alt"></i></a>
+        <a href="#location" class="float-btn map" aria-label="Directions"><i class="fas fa-map-marker-alt"></i></a>
+        <a href="#appointment" class="float-btn book-now">Book Now</a>
+    </div>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="menu-overlay"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <span class="logo-text">Best & Look</span>
+                <span class="logo-subtext">Family Salon</span>
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#appointment" class="btn btn-primary nav-btn">Book Appointment</a></li>
+            </ul>
+
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero" style="background-image: linear-gradient(rgba(10, 10, 10, 0.6), rgba(10, 10, 10, 0.4)), url('assets/images/hero_salon.jpg');">
+        <div class="container hero-content" data-aos="fade-up" data-aos-duration="1000">
+            <div class="rating-badge">
+                <i class="fas fa-star"></i> 4.9 Rating (132 Reviews)
+            </div>
+            <h1>Your Style.<br>Your Confidence.</h1>
+            <p>Experience budget-friendly premium hair, beauty, and grooming services for the whole family. Open until 10 PM.</p>
+            <div class="hero-buttons">
+                <a href="#appointment" class="btn btn-primary">Book an Appointment</a>
+                <a href="tel:[Placeholder Phone Number]" class="btn btn-outline"><i class="fas fa-phone-alt"></i> Call Now</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="about section-padding">
+        <div class="container about-wrapper">
+            <div class="about-img" data-aos="fade-right">
+                <img src="assets/images/about_salon.jpg" alt="Inside Best and Look Family Salon" class="rounded-img shadow-lg">
+                <div class="experience-badge">
+                    <span class="number">4.9<i class="fas fa-star" style="font-size: 1rem;"></i></span>
+                    <span class="text">Top Rated Beauty Parlour</span>
+                </div>
+            </div>
+            <div class="about-content" data-aos="fade-left">
+                <h4 class="section-subtitle">Welcome to Best and Look</h4>
+                <h2 class="section-title">Premium Care in a Clean & Hygienic Atmosphere</h2>
+                <p>At Best and Look Family Salon, we believe that luxury shouldn't break the bank. Our highly skilled stylists provide personalized haircuts, refreshing facials, and complete grooming services tailored just for you.</p>
+                <p>We take pride in maintaining the highest standards of cleanliness and hygiene, ensuring a safe and welcoming environment for every member of your family.</p>
+                <ul class="about-list">
+                    <li><i class="fas fa-check-circle"></i> Budget-Friendly Premium Services</li>
+                    <li><i class="fas fa-check-circle"></i> Skilled & Experienced Stylists</li>
+                    <li><i class="fas fa-check-circle"></i> 100% Hygienic Atmosphere</li>
+                    <li><i class="fas fa-check-circle"></i> Open Late Until 10 PM</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services section-padding bg-light">
+        <div class="container">
+            <div class="section-header text-center" data-aos="fade-up">
+                <h4 class="section-subtitle">What We Offer</h4>
+                <h2 class="section-title">Our Premium Services</h2>
+                <p class="section-desc">Discover our range of professional beauty and grooming solutions.</p>
+            </div>
+            
+            <div class="services-grid">
+                <!-- Service 1 -->
+                <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-img">
+                        <img src="assets/images/service_haircut.jpg" alt="Haircut & Styling">
+                    </div>
+                    <div class="service-info">
+                        <h3>Haircut & Styling</h3>
+                        <p>Personalized haircuts by expert stylists tailored to your unique face shape and lifestyle.</p>
+                    </div>
+                </div>
+                <!-- Service 2 -->
+                <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-img">
+                        <img src="assets/images/service_haircare.jpg" alt="Hair Care">
+                    </div>
+                    <div class="service-info">
+                        <h3>Hair Care</h3>
+                        <p>Deep conditioning, spa treatments, and restorative care for healthy, glowing hair.</p>
+                    </div>
+                </div>
+                <!-- Service 3 -->
+                <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-img">
+                        <img src="assets/images/service_haircolor.jpg" alt="Hair Coloring">
+                    </div>
+                    <div class="service-info">
+                        <h3>Hair Coloring</h3>
+                        <p>Premium global coloring, balayage, and highlights using high-quality products.</p>
+                    </div>
+                </div>
+                <!-- Service 4 -->
+                <div class="service-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="service-img">
+                        <img src="assets/images/service_facial.jpg" alt="Facial & Skin Care">
+                    </div>
+                    <div class="service-info">
+                        <h3>Facial & Skin Care</h3>
+                        <p>Rejuvenating facials, cleanups, and glowing treatments in a relaxing environment.</p>
+                    </div>
+                </div>
+                <!-- Service 5 -->
+                <div class="service-card" data-aos="fade-up" data-aos-delay="500">
+                    <div class="service-img">
+                        <img src="assets/images/service_grooming.jpg" alt="Grooming">
+                    </div>
+                    <div class="service-info">
+                        <h3>Grooming</h3>
+                        <p>Classic beard trims, hot towel shaves, threading, and complete grooming services.</p>
+                    </div>
+                </div>
+                <!-- Service 6 -->
+                <div class="service-card" data-aos="fade-up" data-aos-delay="600">
+                    <div class="service-img">
+                        <img src="assets/images/hero_salon.jpg" alt="Bridal & Special Occasion">
+                    </div>
+                    <div class="service-info">
+                        <h3>Bridal / Special Occasion</h3>
+                        <p>Flawless makeup and elegant updos to make you look stunning on your big day.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="features section-padding">
+        <div class="container">
+            <div class="features-wrapper">
+                <div class="features-text" data-aos="fade-right">
+                    <h4 class="section-subtitle">Why Choose Us</h4>
+                    <h2 class="section-title">The Best & Look Difference</h2>
+                    <p>We are committed to providing top-tier services that exceed your expectations.</p>
+                </div>
+                <div class="features-grid">
+                    <div class="feature-box" data-aos="zoom-in" data-aos-delay="100">
+                        <div class="feature-icon"><i class="fas fa-star"></i></div>
+                        <h4>4.9★ Rated</h4>
+                        <p>Trusted by 132+ happy clients.</p>
+                    </div>
+                    <div class="feature-box" data-aos="zoom-in" data-aos-delay="200">
+                        <div class="feature-icon"><i class="fas fa-cut"></i></div>
+                        <h4>Expert Stylists</h4>
+                        <p>Highly trained professionals.</p>
+                    </div>
+                    <div class="feature-box" data-aos="zoom-in" data-aos-delay="300">
+                        <div class="feature-icon"><i class="fas fa-sparkles"></i></div>
+                        <h4>100% Hygienic</h4>
+                        <p>Clean, sanitized, and safe space.</p>
+                    </div>
+                    <div class="feature-box" data-aos="zoom-in" data-aos-delay="400">
+                        <div class="feature-icon"><i class="fas fa-wallet"></i></div>
+                        <h4>Affordable Luxury</h4>
+                        <p>Premium care at budget prices.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Photo Gallery -->
+    <section id="gallery" class="gallery section-padding bg-light">
+        <div class="container">
+            <div class="section-header text-center" data-aos="fade-up">
+                <h4 class="section-subtitle">Our Work</h4>
+                <h2 class="section-title">Photo Gallery</h2>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item" data-aos="fade-up"><img src="assets/images/service_haircut.jpg" alt="Gallery"></div>
+                <div class="gallery-item" data-aos="fade-up" data-aos-delay="100"><img src="assets/images/service_facial.jpg" alt="Gallery"></div>
+                <div class="gallery-item" data-aos="fade-up" data-aos-delay="200"><img src="assets/images/service_haircolor.jpg" alt="Gallery"></div>
+                <div class="gallery-item" data-aos="fade-up" data-aos-delay="300"><img src="assets/images/service_grooming.jpg" alt="Gallery"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="reviews section-padding">
+        <div class="container">
+            <div class="section-header text-center" data-aos="fade-up">
+                <h4 class="section-subtitle">Testimonials</h4>
+                <h2 class="section-title">What Our Clients Say</h2>
+                <div class="rating-display">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                    <span>4.9 / 5.0 (132 Google Reviews)</span>
+                </div>
+            </div>
+            <div class="reviews-grid">
+                <div class="review-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p>"Excellent service! The salon is very clean and the staff is extremely professional. Best haircut I've had in a long time."</p>
+                    <h4>- Customer Placeholder</h4>
+                </div>
+                <div class="review-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p>"Very premium feel but very reasonable prices. Their grooming package was superb and the atmosphere was relaxing."</p>
+                    <h4>- Customer Placeholder</h4>
+                </div>
+                <div class="review-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p>"Open until 10 PM which is so convenient after work. The stylist gave me great advice on hair care. Highly recommended!"</p>
+                    <h4>- Customer Placeholder</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location & Contact -->
+    <section id="location" class="location section-padding bg-light">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info" data-aos="fade-right">
+                    <h4 class="section-subtitle">Get In Touch</h4>
+                    <h2 class="section-title">Visit Our Salon</h2>
+                    
+                    <div class="info-item">
+                        <div class="icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div>
+                            <h5>Address</h5>
+                            <p>[Address Placeholder from Google Maps]</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="icon"><i class="fas fa-clock"></i></div>
+                        <div>
+                            <h5>Opening Hours</h5>
+                            <p>Open Daily until 10:00 PM</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="icon"><i class="fas fa-phone-alt"></i></div>
+                        <div>
+                            <h5>Phone</h5>
+                            <p>[Placeholder Phone Number]</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="map-container" data-aos="fade-left">
+                    <!-- Google Maps Placeholder Iframe -->
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15226.78652157121!2d78.4312015!3d17.425959!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTfCsDI1JzMzLjUiTiA3OMKwMjUnNTIuMyJF!5e0!3m2!1sen!2sin!4v1620000000000!5m2!1sen!2sin" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Appointment Form -->
+    <section id="appointment" class="appointment section-padding">
+        <div class="container text-center" style="max-width: 600px;" data-aos="zoom-in">
+            <h4 class="section-subtitle">Book Now</h4>
+            <h2 class="section-title">Schedule Your Visit</h2>
+            <p style="margin-bottom: 30px;">Drop your details and we will confirm your appointment shortly.</p>
+            <form class="appointment-form">
+                <input type="text" placeholder="Your Name" required>
+                <input type="tel" placeholder="Phone Number" required>
+                <select required>
+                    <option value="" disabled selected>Select Service</option>
+                    <option value="haircut">Haircut & Styling</option>
+                    <option value="color">Hair Coloring</option>
+                    <option value="facial">Facial & Skin Care</option>
+                    <option value="grooming">Grooming</option>
+                    <option value="bridal">Bridal / Special Occasion</option>
+                </select>
+                <input type="datetime-local" required>
+                <button type="submit" class="btn btn-primary" style="width: 100%;">Book Appointment</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <h3>Best & Look <span>Family Salon</span></h3>
+                <p>Budget-friendly premium hair and grooming services for the entire family. Experience luxury, hygiene, and expert care.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-google"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="#services">Haircut & Styling</a></li>
+                    <li><a href="#services">Hair Coloring</a></li>
+                    <li><a href="#services">Skin Care</a></li>
+                    <li><a href="#services">Grooming</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <p>&copy; 2026 Best and Look Family Salon. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
